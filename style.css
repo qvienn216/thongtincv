@@ -1,0 +1,367 @@
+/* ============================== */
+/* Reset cơ bản cho toàn bộ trang */
+/* ============================== */
+* {
+  margin: 0; /* Xóa khoảng cách mặc định bên ngoài của mọi phần tử */
+  padding: 0; /* Xóa khoảng đệm mặc định bên trong của mọi phần tử */
+  box-sizing: border-box; /* Giúp tính toán width/height dễ dàng hơn (bao gồm cả padding và border) */
+  font-family: Arial, sans-serif; /* Đặt font chữ mặc định cho toàn trang */
+}
+
+/* ============================== */
+/* Phần nền và chữ toàn trang     */
+/* ============================== */
+body {
+  background-color: #2E2E2E; /* Màu nền xám đậm */
+  color: #FFFFFF; /* Màu chữ trắng */
+  height: 100vh; /* Chiều cao bằng toàn màn hình */
+}
+
+/* ============================== */
+/* Khu vực đăng nhập / đăng ký    */
+/* ============================== */
+.log {
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  display: flex; /* Kích hoạt Flexbox để dễ sắp xếp */
+  flex-direction: column; /* Sắp xếp các phần tử con theo cột (dọc) */
+  align-items: center; /* Căn giữa theo chiều ngang (khi flex-direction là column) */
+}
+
+/* ============================== */
+/* Logo nhỏ góc trên bên trái     */
+/* ============================== */
+.logo-top {
+  position: absolute; /* Định vị cố định trên góc trái */
+  top: 15px; 
+  left: 20px; 
+}
+
+.logo-top a {
+  text-decoration: none; /* Bỏ gạch chân mặc định của link */
+  color: #1B48DD; 
+  font-size: 24px; 
+  font-family: 'Irish Grover', cursive;
+}
+
+/* ============================== */
+/* Logo chính giữa trang          */
+/* ============================== */
+.main-logo {
+  font-family: 'Irish Grover', cursive; 
+  font-size: 48px;
+  color: #1B48DD; 
+  margin-top: 50px; /* Cách trên 50px */
+  margin-bottom: 15px; /* Cách dưới 15px */
+  text-align: center; /* Căn giữa ngang */
+}
+
+/* ============================== */
+/* Dòng chữ “Chào mừng bạn”       */
+/* ============================== */
+.welcome {
+  font-size: 32px; 
+  color: #FFFFFF; 
+  text-align: center; 
+  margin-bottom: 5px; /* Cách dưới 5px */
+}
+
+/* Dòng mô tả phụ */
+.subtitle {
+  font-size: 16px; 
+  color: #FFFFFF;
+  text-align: center;
+  margin-bottom: 35px; /* Cách dưới 35px */
+}
+
+/* ============================== */
+/* Hộp đăng nhập chính            */
+/* ============================== */
+.login-box {
+  background-color: #525097;
+  border-radius: 19px; 
+  width: 400px; /* Chiều rộng cố định */
+  padding: 25px 30px; 
+  display: flex; 
+  flex-direction: column; /* Các phần tử xếp dọc */
+}
+
+/* Tiêu đề trong hộp */
+.login-title {
+  font-size: 20px;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+/* Dòng mô tả nhỏ */
+.login-desc {
+  font-size: 13px;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+}
+
+/* Ô nhập (email, mật khẩu...) */
+.login-box input {
+  width: 313px; /* Chiều rộng ô nhập */
+  height: 39px; /* Chiều cao ô nhập */
+  border: none; /* Bỏ viền */
+  border-radius: 5px;
+  padding: 10px; 
+  margin-bottom: 23px; /* Cách ô nhập kế tiếp 23px */
+  outline: none; /* Bỏ viền xanh khi click */
+}
+
+/* ============================== */
+/* Nút xác nhận / đăng nhập       */
+/* ============================== */
+.login-btn {
+  width: 100px;
+  height: 39px;
+  background-color: #5C5050; 
+  border: none;
+  border-radius: 10px;
+  color: #FFFFFF;
+  font-weight: bold; /* Chữ in đậm */
+  align-self: center; /* Căn nút ở giữa trong khung flex */
+  cursor: pointer; /* Khi rê chuột vào hiện bàn tay */
+}
+
+/* Link “Chưa có tài khoản? Đăng ký” */
+.register-link {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #FFFFFF;
+ text-decoration: none; /* Bỏ gạch chân */
+}
+
+/* ============================== */
+/* ======= THANH MENU TRANG ===== */
+/* ============================== */
+.menu {
+  background-color: #3A3A3A; /* Nền xám đậm */
+  display: flex; /* Hiển thị theo hàng ngang */
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: space-between; /* Chia hai bên trái-phải */
+  padding: 10px 20px; 
+}
+
+/* Nhóm bên trái (logo + menu trái) */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Khoảng cách giữa các phần tử */
+}
+
+/* Logo chữ “PnCV” */
+.logo-text {
+  font-family: 'Irish Grover', cursive;
+  font-size: 24px;
+  color: #1B48DD;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+/* Các mục menu: “Đăng tuyển”, “Tìm hồ sơ” */
+.menu-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 500;
+  gap: 5px; /* Cách icon với chữ */
+}
+
+/* Icon trong menu */
+.menu-item img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Nhóm bên phải (Đăng nhập & Đăng ký) */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* Khoảng cách giữa hai nút */
+}
+
+/* Nút chung (áp dụng cho cả đăng nhập & đăng ký) */
+.btn {
+  display: inline-block;
+  padding: 6px 16px; /* Đệm trong nút */
+  border-radius: 8px; /* Bo tròn góc */
+  font-size: 15px;
+  font-weight: 500;
+  color: #FFFFFF;
+  text-decoration: none; /* Bỏ gạch chân */
+}
+
+/* Nút Đăng nhập (màu xanh lá) */
+.login-bn {
+  background-color: #68D425;
+}
+
+/* Nút Đăng ký (màu tím xanh) */
+.signup-btn {
+  background-color: #5029FB;
+}
+
+/* Hiệu ứng khi rê chuột vào nút */
+.btn:hover {
+  opacity: 0.85; /* Làm mờ nhẹ nút */
+  transition: 0.2s; /* Hiệu ứng chuyển trong 0.2 giây */
+}
+
+/* ============================== */
+/* ======= PHẦN HERO (Trang chủ) */
+/* ============================== */
+.hero {
+  background-color: #7E3DFF; /* Nền tím nổi bật */
+  padding: 60px 20px; /* Đệm trong lớn cho vùng hero */
+  color: #FFFFFF;
+}
+
+/* Tiêu đề chính */
+.hero-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Dòng mô tả */
+.hero-sub {
+  font-size: 16px;
+  margin: 3px 0;
+}
+
+/* Nhóm tìm kiếm (3 ô liền nhau) */
+.search-group {
+  display: flex;
+  margin-top: 30px;
+  gap: 20px; /* Khoảng cách giữa ô */
+}
+
+/* Hai ô nhập tìm kiếm đầu tiên */
+.search-input {
+  background-color: #1F1F1F;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 11px;
+  padding: 12px 20px;
+  font-size: 15px;
+  width: 250px;
+  outline: none;
+}
+
+/* Ô tìm kiếm thứ 3 (nút bấm) */
+.search-btn {
+  background-color: #12EF5C;
+  color: black;
+  border: none;
+  border-radius: 11px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Icon trong nút tìm kiếm */
+.search-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+/* Nhóm nút “Khám phá việc làm” & “Tạo CV ngay” */
+.action-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Nút chung */
+.action-btn {
+  border: none;
+  border-radius: 11px;
+  padding: 12px 25px;
+  font-size: 15px;
+  color: #FFFFFF;
+  cursor: pointer;
+  text-decoration: none; /* Bỏ gạch chân nếu là thẻ <a> */
+}
+
+/* Nút “Khám phá việc làm” */
+.explore {
+  background-color: #5029FB;
+}
+
+/* Nút “Tạo CV ngay” */
+.create {
+  background-color: #7E3DFF;
+  border: 1px solid #FFFFFF;
+}
+
+/* Hiệu ứng hover cho nút hành động & nút tìm kiếm */
+.action-btn:hover,
+.search-btn:hover {
+  opacity: 0.9; /* Làm mờ nhẹ khi di chuột vào */
+  transition: 0.2s;
+}
+/* ============================== */
+/* ======= PHẦN HERO 2 (Trang chủ) */
+/* ============================== */
+/* 1. PHẦN CHÍNH CHỨA 3 CỘT THỐNG KÊ (Hero thứ hai) */
+.hero-hai {
+    margin-top: 30px;          /* Tạo khoảng cách 30px với phần hero */
+    padding: 40px 20px;        /* Thêm khoảng trống bên trong khối (trên dưới 40px, trái phải 20px) */
+    text-align: center;        /* Căn giữa nội dung theo chiều ngang */
+}
+
+/* 2. KHUNG CHỨA 3 CỘT THỐNG KÊ */
+.stats-container {
+    display: flex;             /* Dùng Flexbox để sắp xếp 3 cột nằm ngang */
+    justify-content: space-around; /* Chia đều khoảng cách giữa các cột */
+    max-width: 1000px;         /* Giới hạn chiều rộng tối đa là 1000px để không quá dài trên màn hình lớn */
+   
+}
+
+/* 3. MỖI CỘT THỐNG KÊ (một item gồm icon + số + nhãn) */
+.stat-item {
+    display: flex;           
+    flex-direction: column;    /* Sắp xếp icon, số và nhãn theo chiều dọc */
+    align-items: center;       /* Căn giữa các phần tử theo chiều ngang */
+    text-align: center;        /* Căn chữ giữa cho các đoạn văn */
+    padding: 0 10px;           /* Tạo khoảng cách ngang giữa các cột để không bị dính nhau */
+}
+
+/* 4. ICON HIỂN THỊ TRONG MỖI CỘT */
+.stat-icon {
+    width: 50px;             
+    height: auto;              /* Tự động tính chiều cao theo tỉ lệ hình ảnh */
+    margin-bottom: 10px;       /* Tạo khoảng cách giữa icon và số liệu phía dưới */
+}
+
+/* 5. PHẦN HIỂN THỊ SỐ LIỆU (VD: 10,000+, 5,000+...) */
+.stat-number {
+    color: #FFFFFF;          
+    font-size: 24px;          
+    font-weight: bold;        
+    margin: 5px 0;             /* Tạo khoảng cách trên và dưới của con số */
+}
+
+/* 6. NHÃN MÔ TẢ DƯỚI SỐ (VD: Việc làm, Công ty, Ứng tuyển) */
+.stat-label {
+    color: #FFFFFF;       
+    font-size: 15px;          
+}
+/* ============================== */
+/* ======= PHẦN HERO 3(Trang chủ) */
+/* ============================== */
+.hero-ba {
+    margin-top: 10px; 
+    text-align: center;        /* Căn giữa nội dung theo chiều ngang */
+}
+.solutions-label p{ 
+    margin-top: 13px; 
+}
